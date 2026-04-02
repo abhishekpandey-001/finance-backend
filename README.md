@@ -105,8 +105,8 @@ finance-backend/
 1. Clone the repository
 
 ```
-git clone <your-repo-link>
-cd <repo-name>
+git clone https://github.com/abhishekpandey-001/finance-backend
+cd finance-backend
 ```
 
 2. Install dependencies
